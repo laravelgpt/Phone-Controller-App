@@ -1,0 +1,132 @@
+[2025-06-07 22:20:38] Device connected: already connected to 192.168.1.58:5555
+[2025-06-07 22:37:19] Device connected: already connected to 192.168.1.58:5555
+[2025-06-07 22:37:47] Device disconnected
+[2025-06-07 22:37:52] Device connected: connected to 192.168.1.58:5555
+[2025-06-07 22:39:55] Device connected: already connected to 192.168.1.58:5555
+[2025-06-07 22:45:13] Device connected: already connected to 192.168.1.58:5555
+[2025-06-07 22:45:23] Device connected: already connected to 192.168.1.58:5555
+[2025-06-07 23:22:06] Device disconnected
+[2025-06-07 23:22:09] Device connected: connected to 192.168.1.58:5555
+[2025-06-07 23:36:36] Device disconnected
+[2025-06-07 23:36:39] Device connected: connected to 192.168.1.58:5555
+[2025-06-07 23:39:42] Device connected: already connected to 192.168.1.58:5555
+[2025-06-07 23:41:24] Shell command failed: adb desvices - Command '['C:\\Users\\HRB\\Desktop\\controller\\scrcpy\\adb.exe', '-s', '192.168.1.58', 'shell', 'adb desvices']' returned non-zero exit status 127.
+[2025-06-07 23:41:41] Shell command failed: shutdown - Command '['C:\\Users\\HRB\\Desktop\\controller\\scrcpy\\adb.exe', '-s', '192.168.1.58', 'shell', 'shutdown']' returned non-zero exit status 127.
+[2025-06-07 23:42:21] Shell command failed: input keyevent 26 - Command '['C:\\Users\\HRB\\Desktop\\controller\\scrcpy\\adb.exe', '-s', '192.168.1.58', 'shell', 'input keyevent 26']' returned non-zero exit status 255.
+[2025-06-07 23:43:20] Shell command executed: reboot -p
+[2025-06-07 23:43:31] Device disconnected
+[2025-06-07 23:43:31] Device disconnected
+[2025-06-07 23:43:36] Device disconnected
+[2025-06-07 23:43:41] Device disconnected
+[2025-06-07 23:43:46] Device disconnected
+[2025-06-07 23:43:51] Device disconnected
+[2025-06-07 23:43:56] Device disconnected
+[2025-06-07 23:44:01] Device disconnected
+[2025-06-07 23:44:06] Device disconnected
+[2025-06-07 23:44:11] Device disconnected
+[2025-06-07 23:44:16] Device disconnected
+[2025-06-07 23:44:21] Device disconnected
+[2025-06-07 23:44:26] Device disconnected
+[2025-06-07 23:44:31] Device disconnected
+[2025-06-07 23:44:36] Device disconnected
+[2025-06-07 23:44:41] Device disconnected
+[2025-06-07 23:44:46] Device disconnected
+[2025-06-07 23:44:51] Device disconnected
+[2025-06-07 23:44:56] Device disconnected
+[2025-06-07 23:45:02] Device disconnected
+[2025-06-07 23:45:06] Device disconnected
+[2025-06-07 23:45:13] Device disconnected
+[2025-06-07 23:45:16] Device disconnected
+[2025-06-07 23:45:21] Device disconnected
+[2025-06-07 23:45:26] Device disconnected
+[2025-06-07 23:45:31] Device disconnected
+[2025-06-07 23:45:36] Device disconnected
+[2025-06-07 23:45:41] Device disconnected
+[2025-06-07 23:45:46] Device disconnected
+[2025-06-07 23:45:53] Device disconnected
+[2025-06-07 23:45:56] Device disconnected
+[2025-06-07 23:46:01] Device disconnected
+[2025-06-07 23:46:06] Device disconnected
+[2025-06-07 23:46:11] Device disconnected
+[2025-06-07 23:46:16] Device disconnected
+[2025-06-07 23:46:21] Device disconnected
+[2025-06-07 23:46:26] Device disconnected
+[2025-06-07 23:46:31] Device disconnected
+[2025-06-07 23:46:37] Device disconnected
+[2025-06-07 23:46:41] Device disconnected
+[2025-06-07 23:46:46] Device disconnected
+[2025-06-07 23:46:51] Device disconnected
+[2025-06-07 23:46:56] Device disconnected
+[2025-06-07 23:47:01] Device disconnected
+[2025-06-07 23:47:07] Device disconnected
+[2025-06-07 23:47:11] Device disconnected
+[2025-06-07 23:47:16] Device disconnected
+[2025-06-07 23:47:22] Device disconnected
+[2025-06-07 23:47:27] Device disconnected
+[2025-06-07 23:47:32] Device disconnected
+[2025-06-07 23:49:53] Device disconnected
+[2025-06-07 23:49:59] Device disconnected
+[2025-06-07 23:50:03] Device disconnected
+[2025-06-07 23:50:08] Device disconnected
+[2025-06-07 23:50:58] Device disconnected
+[2025-06-07 23:51:01] Device disconnected
+[2025-06-07 23:51:06] Device disconnected
+[2025-06-07 23:51:11] Device disconnected
+[2025-06-07 23:51:16] Device disconnected
+[2025-06-07 23:51:21] Device disconnected
+[2025-06-07 23:51:26] Device disconnected
+[2025-06-07 23:51:31] Device disconnected
+[2025-06-07 23:51:36] Device disconnected
+[2025-06-07 23:51:41] Device disconnected
+[2025-06-07 23:51:46] Device disconnected
+[2025-06-07 23:51:51] Device disconnected
+[2025-06-07 23:51:58] Device disconnected
+[2025-06-07 23:52:01] Device disconnected
+[2025-06-07 23:52:06] Device disconnected
+[2025-06-07 23:52:11] Device disconnected
+[2025-06-07 23:52:16] Device disconnected
+[2025-06-07 23:53:40] Device disconnected
+[2025-06-07 23:53:45] Device disconnected
+[2025-06-07 23:53:50] Device disconnected
+[2025-06-07 23:53:55] Device disconnected
+[2025-06-07 23:54:00] Device disconnected
+[2025-06-07 23:54:05] Device disconnected
+[2025-06-07 23:54:10] Device disconnected
+[2025-06-07 23:54:15] Device disconnected
+[2025-06-07 23:54:20] Device disconnected
+[2025-06-07 23:54:25] Device disconnected
+[2025-06-07 23:54:30] Device disconnected
+[2025-06-07 23:54:35] Device disconnected
+[2025-06-07 23:54:40] Device disconnected
+[2025-06-07 23:54:45] Device disconnected
+[2025-06-07 23:54:50] Device disconnected
+[2025-06-07 23:54:55] Device disconnected
+[2025-06-07 23:55:00] Device disconnected
+[2025-06-07 23:55:05] Device disconnected
+[2025-06-07 23:55:10] Device disconnected
+[2025-06-07 23:55:15] Device disconnected
+[2025-06-07 23:55:20] Device disconnected
+[2025-06-07 23:55:25] Device disconnected
+[2025-06-07 23:55:30] Device disconnected
+[2025-06-07 23:55:35] Device disconnected
+[2025-06-07 23:55:40] Device disconnected
+[2025-06-07 23:55:45] Device disconnected
+[2025-06-07 23:55:50] Device disconnected
+[2025-06-07 23:55:55] Device disconnected
+[2025-06-07 23:56:00] Device disconnected
+[2025-06-07 23:56:05] Device disconnected
+[2025-06-07 23:56:10] Device disconnected
+[2025-06-07 23:56:15] Device disconnected
+[2025-06-07 23:56:20] Device disconnected
+[2025-06-07 23:56:25] Device disconnected
+[2025-06-07 23:56:30] Device disconnected
+[2025-06-07 23:56:35] Device disconnected
+[2025-06-07 23:56:40] Device disconnected
+[2025-06-07 23:56:45] Device disconnected
+[2025-06-07 23:56:50] Device disconnected
+[2025-06-07 23:56:55] Device disconnected
+[2025-06-07 23:57:00] Device disconnected
+[2025-06-07 23:57:05] Device disconnected
+[2025-06-07 23:57:10] Device disconnected
+[2025-07-14 00:04:50] Device connected: cannot connect to 192.168.1.58:5555: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond. (10060)
+[2025-07-14 00:05:49] Device connected: cannot connect to 192.168.1.58:5555: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond. (10060)
