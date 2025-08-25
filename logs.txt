@@ -1,0 +1,6 @@
+🚀 Launched scrcpy for 192.168.1.99:38733 with res default
+🚀 Launched scrcpy for 192.168.1.99:5555 with res 800x600
+📡 192.168.1.99:38733 ➜ unable to connect to 192.168.1.99:38733: cannot connect to 192.168.1.99:38733: No connection could be made because the target machine actively refused it. (10061)
+📡 192.168.1.99:5555 ➜ already connected to 192.168.1.99:5555
+🚀 Launched scrcpy for 192.168.1.99:38733 with res 800x600
+🚀 Launched scrcpy for 192.168.1.99:5555 with res 800x600
